@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# LaTeX build byproducts
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.synctex(busy)
+
+# Profiling traces can be very large
+*.etl
+*.profile_detail.csv
+
+# Local scratch outputs
+data/test_*.json
+tmp/
